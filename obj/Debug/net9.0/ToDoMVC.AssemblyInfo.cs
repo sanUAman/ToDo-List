@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ToDoMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3844fd40cdfa172aee47d75875d86a3b4111c561")]
 [assembly: System.Reflection.AssemblyProductAttribute("ToDoMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ToDoMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

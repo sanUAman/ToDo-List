@@ -9,6 +9,10 @@
 
 <h1 class="mb-3">Мої завдання</h1>
 
+<div class="mb-3">
+    <a class="btn btn-success" asp-action="Create">Додати завдання</a>
+</div>
+
 <form method="get" class="row g-2 mb-3">
     <div class="col-md-4">
         <input name="q" value="@q" class="form-control" placeholder="Пошук за назвою..." />
@@ -35,10 +39,6 @@
     </div>
 </form>
 
-<div class="mb-3">
-    <a class="btn btn-success" asp-action="Create">Додати завдання</a>
-</div>
-
 <table class="table table-striped align-middle">
     <thead>
         <tr>
@@ -46,6 +46,7 @@
             <th>Назва</th>
             <th style="width:140px;">Дедлайн</th>
             <th style="width:120px;">Пріоритет</th>
+            <th style="width:250px;">Опис</th>
             <th style="width:160px;"></th>
         </tr>
     </thead>
@@ -70,6 +71,7 @@
                 </td>
                 <td>@(t.DueAt?.ToString("yyyy-MM-dd") ?? "—")</td>
                 <td>@t.Priority</td>
+                <td>@t.Discription</td>
                 <td class="text-end">
                     <div class="w-100">
                         <a class="btn btn-sm btn-primary w-50" asp-action="Edit" asp-route-id="@t.Id">Змінити</a>

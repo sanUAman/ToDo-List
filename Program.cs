@@ -19,9 +19,9 @@ using (var scope = app.Services.CreateScope())
     if (!db.TodoItems.Any())
     {
         db.TodoItems.AddRange(
-            new TodoItem { Title = "Спробувати додаток", Priority = Priority.High, DueAt = DateTime.UtcNow.AddDays(1) },
-            new TodoItem { Title = "Додати нове завдання", Priority = Priority.Medium },
-            new TodoItem { Title = "Позначити виконаним", Priority = Priority.Low, IsDone = true }
+            new TodoItem { Title = "Спробувати додаток", Priority = Priority.Високий },
+            new TodoItem { Title = "Додати нове завдання", Priority = Priority.Середній },
+            new TodoItem { Title = "Позначити виконаним", Priority = Priority.Низький }
         );
         db.SaveChanges();
     }

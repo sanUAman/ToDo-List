@@ -218,4 +218,5 @@ C:\Users\dziva\source\repos\ToDoMVC\ToDoMVC\obj\Debug\net9.0\refint\ToDoMVC.dll
 C:\Users\dziva\source\repos\ToDoMVC\ToDoMVC\obj\Debug\net9.0\ToDoMVC.pdb
 C:\Users\dziva\source\repos\ToDoMVC\ToDoMVC\obj\Debug\net9.0\ToDoMVC.genruntimeconfig.cache
 C:\Users\dziva\source\repos\ToDoMVC\ToDoMVC\obj\Debug\net9.0\ref\ToDoMVC.dll
+C:\Users\dziva\source\repos\ToDoMVC\ToDoMVC\obj\Debug\net9.0\ToDoMVC.sourcelink.json
 C:\Users\dziva\source\repos\ToDoMVC\ToDoMVC\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
